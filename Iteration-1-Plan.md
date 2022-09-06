@@ -49,3 +49,15 @@ Review your work and what you learned about applying a process and/or technology
 
 Summarize what you learned here. This is a reminder to yourself and an aid to other students.
 
+## Milestone
+
+1. Install django
+2. Create the admin page
+3. Add 2 polls question
+4. Create Css and Bootstrap
+5. Create unit tests
+
+## Acceptance Criteria
+
+The web browser can vote in the polls, and the admin can see the score of the vote. Even the web browser can run smoothly without error.
+
