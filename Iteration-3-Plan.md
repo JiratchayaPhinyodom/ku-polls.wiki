@@ -15,3 +15,7 @@ Adding the User Authentication system and improving the voting process so that e
 1. The polling app has pages for signing up, logging in, and logging out. 
 2. Each user's prior vote is displayed on the poll detail page. 
 3. Each test need to be successful.
+
+## Retrospective Summary
+
+I learn more about login logout and signup system. I learn to make more condition in vote.
